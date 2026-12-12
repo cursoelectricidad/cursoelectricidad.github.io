@@ -3,7 +3,7 @@ title: "Curso Electricidad - Centro Formación Profesional Nº 17 - Argentina."
 x-toc-enable: false
 ---
 
-Esto es un curso basado fuertemente en las **normas AEA (Asociación Electrotécnica Argentina) 90364-7-770 (Viviendas)**.
+Esto es un curso basado en las **normas AEA (Asociación Electrotécnica Argentina) 90364-7-770 (Viviendas)**.
 Esta es la guia: [https://archive.org/details/aea-770/AEA%20770/mode/1up](https://archive.org/details/aea-770/AEA%20770/mode/1up)
 
 El profesor la llama "el reglamento de la AEA para la ejecución de instalaciones eléctricas en inmuebles" y la presenta como el respaldo de todo lo que enseña. El profesor pide que escriban, tal cual, que **"una instalación es segura y confiable cuando la hizo un instalador habilitado que aplicó el reglamento de la AEA y usó materiales normalizados IRAM."** (es una pregunta de examen) La AEA le dice al instalador cómo tiene que hacer las cosas.
@@ -14,7 +14,7 @@ También algunas clases teóricas como aprender a leer planos eléctricos y cál
 Además de la AEA, cita estas fuentes:   
 
 - **Normas IRAM** 2224 y 2005 (conectores), 2220, 2262 y 2268 (conductores subterráneos).  
-- **Planos del pilar de EMSA** ([https://energiademisiones.com.ar/planos-del-pilar](https://energiademisiones.com.ar/planos-del-pilar)).  
+- **Planos del pilar de EMSA (EMSA es de Posadas, fijate la de tu ciudad quizás sea diferente)** ([https://energiademisiones.com.ar/planos-del-pilar](https://energiademisiones.com.ar/planos-del-pilar)).  
 - **Catálogos de Genrod y Tubeelectric.** Genrod es proveedor de materiales y tiene PDFs de tableros y puesta a tierra.  
 
 
