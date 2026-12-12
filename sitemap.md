@@ -98,7 +98,7 @@ List of pages:
 * /contact.md: [Contacto](/contact.md)
 * /dudas.md: [Dudas.](/dudas.md)
 * /final.md: [Clase Nº Final: [FOTOCOPIAS] Imágenes, videos enviados por de WhatsApp.](/final.md)
-* /: ["Curso Electricidad - CFP Nº 17"](/)
+* /: ["Curso Electricidad - Centro Formación Profesional Nº 17 - Argentina."](/)
 * /license.md: [License](/license.md)
 * /logo-license.md: [Unlicinsed bunnies](/logo-license.md)
 * /preguntas_examen.md: [Recompilación de posibles preguntas de examen para auxiliar electricista.](/preguntas_examen.md)
@@ -106,7 +106,7 @@ List of pages:
 * /template-license.md: [Template license](/template-license.md)
 * /texto_trabajo_practico.md: [Trabajo práctico: cálculo de materiales.](/texto_trabajo_practico.md)
 * /todas_las_imagenes.md: [Todas las fotos del curso de electricidad. CLICK ACA.](/todas_las_imagenes.md)
-* /todo_en_uno_pdf.md: [TODAS LAS PUBLICACIONES JUNTAS EN UN PDF PARA IMPRIMIR. DESCARGAR PDF COMPLETO Y TODOS LOS AUDIOS EN UN SOLO AUDIO (20 VECES AMPLIFICADO EL VOLUMEN).](/todo_en_uno_pdf.md)
+* /todo_en_uno_pdf.md: [TODAS LAS PUBLICACIONES JUNTAS EN UN PDF PARA IMPRIMIR. DESCARGAR PDF COMPLETO Y TODOS LOS AUDIOS EN UN SOLO AUDIO](/todo_en_uno_pdf.md)
 * /trabajo_practico_calculo_materiales.md: [Trabajo práctico: cálculo de materiales.](/trabajo_practico_calculo_materiales.md)
 </div>
 

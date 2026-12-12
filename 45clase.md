@@ -3,15 +3,16 @@
 % 05 Julio 2025
 
 **Audio en Vocaroo**   
+
 [https://vocaroo.com/1oHoZB8WNiFg](https://vocaroo.com/1oHoZB8WNiFg)   
+
 **Audio en Archive**   
+
 [https://archive.org/details/record-175](https://archive.org/details/record-175)   
+
 **Audio en YouTube**   
+
 [https://www.youtube.com/embed/i_kczf-bAk0](https://www.youtube.com/embed/i_kczf-bAk0)   
-
----
-
-Fin
 
 ---
 
@@ -424,8 +425,14 @@ Esto te dejaría un **documento práctico y resumido para estudio o uso en obra*
 Electricidad / Clase 44: Teoría. Riesgo eléctrico. Elementos de protección. Vimos videos en proyector.
 
 ###### Audio en Vocaroo:
+
 https://vocaroo.com/1oHoZB8WNiFg
+
 ###### Audio en Archive:
+
 https://archive.org/details/record-175
+
 ###### Audio en YouTube:
+
 https://www.youtube.com/embed/i_kczf-bAk0
+
